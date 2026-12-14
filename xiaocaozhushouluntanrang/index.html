@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小草助手论坛_免费软件使用交流_工具教程与互助社区</title>
+<meta name="description" content="小草助手论坛是中文软件使用交流与工具教程互助社区，提供实用工具推荐、使用技巧解析、常见问题答疑与资源分享案例。">
+<meta name="keywords" content="小草助手论坛,软件使用交流,工具教程,互助社区,实用工具推荐">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xiaocaozhushou.example/">
+<meta property="og:title" content="小草助手论坛_免费软件使用交流_工具教程与互助社区">
+<meta property="og:description" content="小草助手论坛聚焦实用工具推荐、软件使用教程与互助答疑，持续沉淀可复用的经验案例。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小草助手论坛",
+  "url": "https://www.xiaocaozhushou.example/",
+  "description": "小草助手论坛是中文软件使用交流与工具教程互助社区。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiaocaozhushou.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f7a6a;
+  --brand-deep:#145e51;
+  --brand-soft:#e3f3ef;
+  --accent:#e07a3f;
+  --accent-soft:#fdece2;
+  --ink:#1d2b2a;
+  --ink-2:#3f5351;
+  --ink-3:#6c807e;
+  --line:#dbe7e4;
+  --bg:#f5faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,94,81,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+.wrap{width:min(100% - 2rem, var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,250,249,.92);
+  backdrop-filter:saturate(150%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.04em;color:var(--brand-deep)}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#43b39c);
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.42rem .72rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .18s ease,color .18s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.is-active{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 88% -10%, rgba(224,122,63,.16), transparent 70%),
+    radial-gradient(900px 420px at 5% 110%, rgba(31,122,106,.16), transparent 70%),
+    linear-gradient(180deg,#ffffff, var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.2rem 0 2.6rem}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.5rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.03rem;color:var(--ink-2);max-width:46ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,122,106,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div{min-width:92px}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.3}
+.hero-stats span{font-size:.85rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{margin-bottom:1.6rem;max-width:70ch}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .5rem;letter-spacing:.01em}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .65rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* search + filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-field{position:relative;flex:1 1 240px;min-width:200px}
+.search-field input{
+  width:100%;padding:.7rem 2.4rem .7rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-field input::placeholder{color:var(--ink-3)}
+.search-field .icon{position:absolute;right:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.38rem .85rem;font-size:.88rem;cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9e2dc}
+.card-media{aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.card h3{font-size:1.05rem;margin:0;line-height:1.5}
+.card p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-3)}
+.react{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.26rem .68rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:all .16s ease;
+}
+.react:hover{border-color:var(--brand);color:var(--brand-deep)}
+.react[aria-pressed="true"].like{background:var(--accent-soft);border-color:var(--accent);color:#b9541e}
+.react[aria-pressed="true"].fav{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.no-result{
+  display:none;padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:#fff;color:var(--ink-2);text-align:center;font-size:.95rem;
+}
+
+/* about / columns */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.prose p{color:var(--ink-2);font-size:.97rem;margin:0 0 .95rem}
+.prose h3{font-size:1.08rem;margin:1.4rem 0 .5rem}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;font-size:1.08rem}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.steps li{display:flex;gap:.8rem;align-items:flex-start}
+.steps .num{
+  flex:0 0 auto;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:700;font-size:.88rem;
+}
+.steps p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.steps strong{color:var(--ink)}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.feature:hover{transform:translateY(-3px);border-color:#c9e2dc;box-shadow:var(--shadow)}
+.feature .ico{
+  width:2.4rem;height:2.4rem;border-radius:10px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;margin-bottom:.7rem;font-size:1.05rem;
+}
+.feature h3{font-size:1rem;margin:0 0 .35rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* quote band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),#2a8f7c);
+  color:#eaf6f3;border-radius:var(--radius);padding:2.1rem 1.6rem;
+}
+.band h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.25rem,2.3vw,1.6rem)}
+.band p{color:#d3ece7;margin:0 0 1.2rem;max-width:62ch;font-size:.97rem}
+.band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.band-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.22)}
+.band-stats b{display:block;font-size:1.4rem;color:#fff;line-height:1.3}
+.band-stats span{font-size:.86rem;color:#c9e7e1}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.faq-q .sign{flex:0 0 auto;color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s ease}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* news / timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--line);display:grid;gap:1.1rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline h3{font-size:1rem;margin:.2rem 0 .25rem}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* authors */
+.authors{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.author{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.author img{width:70px;height:70px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid var(--brand-soft)}
+.author h3{font-size:1rem;margin:0 0 .2rem}
+.author .role{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.author p{font-size:.88rem;color:var(--ink-2);margin:.55rem 0 .8rem}
+.link-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;font-size:.84rem;color:var(--brand-deep);cursor:pointer}
+.link-btn:hover{border-color:var(--brand);background:var(--brand-soft)}
+
+/* modal + toast */
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:1rem;
+  background:rgba(16,38,35,.55);
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.4rem 1.4rem 1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);position:relative;
+}
+.modal-box h3{margin:0 0 .5rem;font-size:1.1rem}
+.modal-box p{margin:0 0 .9rem;font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--brand-soft);color:var(--brand-deep);
+  width:1.9rem;height:1.9rem;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal-box label{display:block;font-size:.86rem;color:var(--ink-2);margin:.6rem 0 .25rem}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;font:inherit;font-size:.93rem;color:var(--ink);
+}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:95;
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);border-color:var(--brand)}
+
+/* footer */
+.site-footer{background:#10312b;color:#c6dcd8;margin-top:1rem;padding:2.4rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.04em}
+.site-footer a{color:#c6dcd8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer p{font-size:.9rem;color:#a9c4bf;margin:0 0 .8rem}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.84rem;color:#8fada8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 0 2rem}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .authors{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;order:3;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem}
+  .main-nav a{padding:.55rem .8rem;border-radius:10px}
+  .header-inner{flex-wrap:wrap}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .grid-3,.grid-2,.feature-grid,.authors{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem}
+  section{padding:2.2rem 0}
+  .band{padding:1.6rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小草助手论坛 首页">
+      <span class="logo-mark" aria-hidden="true">草</span>
+      <span>小草助手论坛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#topics">精选话题</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#value">社区价值</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#authors">内容团队</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">软件使用交流 · 工具教程互助</span>
+        <h1 id="hero-title">小草助手论坛：让每一次<em>工具使用</em>都有答案</h1>
+        <p class="lead">小草助手论坛是面向中文用户开放交流的实用软件社区。这里汇集日常工具的使用技巧、常见问题的排查思路和真实场景的经验记录，帮助你把工具真正用起来、用得稳、用得久。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览精选话题</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1.2 万+</b><span>注册成员</span></div>
+          <div><b>860+</b><span>经验帖沉淀</span></div>
+          <div><b>14</b><span>话题分类</span></div>
+          <div><b>24h</b><span>平均答疑响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="小草助手论坛成员围坐交流软件使用技巧的场景" loading="eager" width="900" height="563">
+      </figure>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选话题</span>
+        <h2 id="topics-title">围绕小草助手论坛的高频使用场景</h2>
+        <p>以下内容均来自社区成员的日常使用记录与实践复盘，覆盖工具选择、使用流程、问题排查与协作习惯，可按关键词快速筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-field">
+          <label for="topicSearch" class="sr-only" style="position:absolute;left:-9999px">搜索话题</label>
+          <input type="search" id="topicSearch" placeholder="搜索话题关键词，例如：备份、快捷键、教程" autocomplete="off">
+          <span class="icon" aria-hidden="true">🔍</span>
+        </div>
+        <div class="chips" role="group" aria-label="话题分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="工具" aria-pressed="false">工具</button>
+          <button class="chip" data-cat="教程" aria-pressed="false">教程</button>
+          <button class="chip" data-cat="排查" aria-pressed="false">排查</button>
+          <button class="chip" data-cat="协作" aria-pressed="false">协作</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-cat="工具">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=70" alt="小草助手论坛推荐的多款桌面实用工具界面截图" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <span class="tagline">工具推荐</span>
+            <h3>如何挑选适合自己的轻量工具组合</h3>
+            <p>从占用资源、更新频率、导出能力三个角度出发，梳理一套不容易踩坑的工具筛选标准，适合新成员快速建立判断框架。</p>
+            <div class="card-foot">
+              <button class="react like" aria-pressed="false" data-count="128">👍 <span class="n">128</span></button>
+              <button class="react fav" aria-pressed="false">☆ 收藏</button>
+              <span>阅读 3.1k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="教程">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="成员在小草助手论坛学习工具教程并记录快捷操作步骤" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <span class="tagline">操作教程</span>
+            <h3>把重复操作变成三步固定流程</h3>
+            <p>以日常工作流为例子，演示如何拆分步骤、记录关键参数、设置可复用的操作模板，让新手也能照着做对。</p>
+            <div class="card-foot">
+              <button class="react like" aria-pressed="false" data-count="96">👍 <span class="n">96</span></button>
+              <button class="react fav" aria-pressed="false">☆ 收藏</button>
+              <span>阅读 2.6k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="排查">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=700&q=70" alt="用户在小草助手论坛查阅问题排查清单并记录日志信息" loading="lazy" width="700" height="471">
+          </div>
+          <div class="card-body">
+            <span class="tagline">问题排查</span>
+            <h3>打不开、报错、卡顿：通用排查顺序</h3>
+            <p>把常见故障拆成环境、权限、配置、网络四层，按顺序排除，避免直接重装带来的二次麻烦，附检查清单。</p>
+            <div class="card-foot">
+              <button class="react like" aria-pressed="false" data-count="152">👍 <span class="n">152</span></button>
+              <button class="react fav" aria-pressed="false">☆ 收藏</button>
+              <span>阅读 4.4k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="协作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="团队成员围绕小草助手论坛的协作话题展开讨论" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <span class="tagline">团队协作</span>
+            <h3>多人共享一套配置文件的稳妥做法</h3>
+            <p>介绍命名约定、版本留存与回滚思路，降低多人同时改动带来的混乱，让协作过程可追溯、可还原。</p>
+            <div class="card-foot">
+              <button class="react like" aria-pressed="false" data-count="74">👍 <span class="n">74</span></button>
+              <button class="react fav" aria-pressed="false">☆ 收藏</button>
+              <span>阅读 1.9k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70" alt="桌面端工具配置与备份方案演示画面" loading="lazy" width="700" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tagline">数据安全</span>
+            <h3>配置与数据的双份备份习惯</h3>
+            <p>本地保留一份、异地保留一份，配合固定周期的校验动作，是小草助手论坛成员反复强调的低成本安全策略。</p>
+            <div class="card-foot">
+              <button class="react like" aria-pressed="false" data-count="88">👍 <span class="n">88</span></button>
+              <button class="react fav" aria-pressed="false">☆ 收藏</button>
+              <span>阅读 2.2k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="教程">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=70" alt="学习者按教程整理笔记与快捷键清单" loading="lazy" width="700" height="467">
+          </div>
+          <div class="card-body">
+            <span class="tagline">效率提升</span>
+            <h3>把快捷键练成肌肉记忆的四周计划</h3>
+            <p>每周只攻一组常用键位，配合场景化练习和复盘记录，四周之后操作速度的提升相当直观。</p>
+            <div class="card-foot">
+              <button class="react like" aria-pressed="false" data-count="61">👍 <span class="n">61</span></button>
+              <button class="react fav" aria-pressed="false">☆ 收藏</button>
+              <span>阅读 1.5k</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的话题，换一个关键词试试，例如“备份”“教程”或“排查”。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">使用指南</span>
+        <h2 id="guide-title">在小草助手论坛高效获取答案的四步路径</h2>
+        <p>社区内容以“可照做”为目标组织，无论是第一次进入的新成员，还是已经熟悉工具的老成员，都可以按下面的路径快速定位信息。</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>从提问到解决的完整闭环</h3>
+          <ol class="steps">
+            <li>
+              <span class="num">1</span>
+              <p><strong>先搜索再提问。</strong>输入工具名称与具体现象，例如“导出失败 提示权限不足”，多数基础问题在历史帖中已有完整记录与验证结果。</p>
+            </li>
+            <li>
+              <span class="num">2</span>
+              <p><strong>按模板描述环境。</strong>补齐系统版本、工具版本、操作步骤与报错截图，信息越完整，得到准确判断的概率越高。</p>
+            </li>
+            <li>
+              <span class="num">3</span>
+              <p><strong>对照清单自行排查。</strong>环境、权限、配置、网络四层依次确认，先排除最常见的可能性，再确认是否需要进一步求助。</p>
+            </li>
+            <li>
+              <span class="num">4</span>
+              <p><strong>把结果回帖沉淀。</strong>问题解决后补充生效做法与注意事项，让后续成员能够直接复用，这也是社区内容持续增长的方式。</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="prose">
+          <h3>内容组织原则</h3>
+          <p>小草助手论坛采用“场景—步骤—验证—边界”的四段式结构记录经验。场景说明为什么需要这个操作，步骤描述具体怎么做，验证给出可以观察到的结果，边界则列出不适用的情况。</p>
+          <p>这样的结构让内容具备复核性：其他成员按照同样的步骤操作，能够判断自己的情况是否满足前提，也能看出结果是否符合预期，而不是只得到一个模糊结论。</p>
+          <h3>新手最常忽略的三件事</h3>
+          <p>第一是版本差异，同一份教程在不同版本上的菜单名称可能不同；第二是路径中的空格与中文符号，容易引发不易察觉的失败；第三是操作前没有留存原配置，一旦改错难以回退。</p>
+          <p>针对这三点，社区在教程帖中固定加入“适用版本”“注意事项”“回退方法”三个小标题，提醒读者在动手之前先做确认。</p>
+          <h3>关于回复质量</h3>
+          <p>成员在回复时建议说明判断依据，而不是只给出结论。能被复述、能被验证的答复，才是对小草助手论坛最有价值的贡献。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="value-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">社区价值</span>
+        <h2 id="value-title">小草助手论坛坚持的四项内容标准</h2>
+        <p>我们把社区价值落在可检验的编辑规范上，让内容既能被新成员读懂，也能被老成员信任。</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>真实场景优先</h3>
+          <p>每篇经验都标注具体使用场景与前提条件，不写空泛结论，读者能判断是否与自己情况一致。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>步骤可复核</h3>
+          <p>关键操作拆解为编号步骤，并给出可观察的验证结果，方便成员对照确认是否执行到位。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>边界写清楚</h3>
+          <p>明确适用范围与不适用情况，避免误用导致时间浪费，涉及数据操作时额外提示备份。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✚</div>
+          <h3>答疑保持友善</h3>
+          <p>回复强调说明依据与提供替代思路，避免简单否定，让提问者真正理解问题所在。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="band-title">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="band-title">加入小草助手论坛，把踩过的坑变成共享经验</h2>
+        <p>无论你是刚开始接触实用软件，还是已经在使用中积累了成套技巧，社区都欢迎你把过程写下来。一次清晰的记录，往往能替后来的人省下几个小时的摸索时间。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="joinBtn">我想参与投稿</button>
+          <button class="btn btn-ghost" id="copyBtn">复制社区入口链接</button>
+        </div>
+        <div class="band-stats">
+          <div><b>860+</b><span>经验帖与教程</span></div>
+          <div><b>5,400+</b><span>互助答复记录</span></div>
+          <div><b>14</b><span>话题分类</span></div>
+          <div><b>97%</b><span>答疑满意度反馈</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">社区动态</span>
+        <h2 id="news-title">近期话题与内容进展</h2>
+        <p>记录社区在内容建设与讨论方向上的变化，便于成员了解当前值得关注的主题。</p>
+      </div>
+
+      <div class="split">
+        <ul class="timeline">
+          <li>
+            <time datetime="2026-11-26">2026年11月26日</time>
+            <h3>新增“故障排查清单”专题</h3>
+            <p>把分散在讨论中的排查思路整理成清单形式，覆盖环境、权限、配置、网络四类问题，方便新成员逐步对照。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-12">2026年11月12日</time>
+            <h3>快捷键练习周活动启动</h3>
+            <p>成员按周提交练习记录，分享实际提速感受与易混淆键位，形成了更贴近日常使用的练习顺序。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-28">2026年10月28日</time>
+            <h3>备份方案讨论帖完成整理</h3>
+            <p>社区把关于本地与异地双份备份的讨论合并为一份完整方案，明确周期、校验方式与恢复演练要点。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-09">2026年10月9日</time>
+            <h3>教程模板加入“回退方法”栏目</h3>
+            <p>所有涉及配置修改的教程统一增加回退说明，降低误操作带来的风险，也提高了内容可复核性。</p>
+          </li>
+        </ul>
+
+        <div class="prose">
+          <h3>内容评审是怎么做的</h3>
+          <p>每篇投稿在公开前会经过一轮编辑检查，重点看三件事：步骤是否完整、前提是否写清、结论能否被验证。对于涉及数据的操作，编辑会额外确认是否提供了备份建议。</p>
+          <h3>讨论氛围的维护</h3>
+          <p>社区鼓励带着细节提问，也鼓励在回答中说明判断过程。单纯否定或者只给一个模糊建议的回复，会被编辑提醒补充依据。</p>
+          <h3>长期沉淀的收益</h3>
+          <p>一年下来，高频问题大多可以在搜索中直接找到答案，成员的时间更多用在真正需要讨论的复杂场景上。这种积累速度，正是小草助手论坛持续运营的意义所在。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于小草助手论坛的常见问题</h2>
+        <p>以下问题由新成员提问频率整理而来，点击标题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次来，应该从哪里看起？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先浏览“精选话题”，找到与当前需求最接近的场景；如果问题已经很明确，可以直接使用搜索框输入工具名称与具体现象，通常能直接定位到对应经验帖。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">提问时提供哪些信息更容易获得回答？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>请写清系统版本、工具版本、完整操作步骤、实际结果与预期结果的差异，必要时附上截图。信息越具体，判断越准确，来回确认的次数也越少。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我可以把自己的使用经验整理成帖吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>非常欢迎。建议按“场景—步骤—验证—边界”的顺序组织内容，并注明适用版本；涉及数据修改的操作请补充备份与回退方法，方便他人复核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索结果太多，怎么判断哪篇更可靠？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>优先查看标注了版本信息、包含验证步骤、并且有成员回帖确认有效的内容。同时留意帖内是否说明了适用前提，前提一致时参考价值最高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区的内容会定期更新吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。工具版本变化后，编辑会提醒成员补充适用说明；高频问题的解答也会按新的实践结果修订，确保内容与当前使用情况保持一致。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="authors" aria-labelledby="authors-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容团队</span>
+        <h2 id="authors-title">负责内容整理的社区成员</h2>
+        <p>他们长期参与话题整理与教程校验，把零散讨论变成结构清晰、可以反复使用的经验内容。</p>
+      </div>
+
+      <div class="authors">
+        <div class="author">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="小草助手论坛内容编辑林知夏的头像" loading="lazy" width="200" height="200">
+          <h3>林知夏</h3>
+          <span class="role">内容编辑</span>
+          <p>负责教程结构统一与适用版本标注，擅长把复杂操作拆成可照做的步骤。</p>
+          <button class="link-btn" data-author="林知夏：内容编辑，专注操作流程整理与教程复核，累计整理教程一百二十余篇。">查看作者信息</button>
+        </div>
+        <div class="author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="小草助手论坛排查话题负责人周牧的头像" loading="lazy" width="200" height="200">
+          <h3>周牧</h3>
+          <span class="role">排查话题负责人</span>
+          <p>维护故障排查清单，擅长从报错信息反推原因，强调先确认再动手。</p>
+          <button class="link-btn" data-author="周牧：排查话题负责人，主导维护环境、权限、配置、网络四层排查清单。">查看作者信息</button>
+        </div>
+        <div class="author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="小草助手论坛成员代表苏念的头像" loading="lazy" width="200" height="200">
+          <h3>苏念</h3>
+          <span class="role">成员代表</span>
+          <p>收集成员反馈并组织专题讨论，让社区内容更贴近真实使用场景。</p>
+          <button class="link-btn" data-author="苏念：成员代表，负责收集提问频率与反馈建议，推动专题讨论与内容修订。">查看作者信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小草助手论坛</h3>
+        <p>中文软件使用交流与工具教程互助社区，持续沉淀可复用、可验证的使用经验，让工具真正服务于日常。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#topics">精选话题</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#value">社区价值</a></li>
+          <li><a href="#news">社区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#authors">内容团队</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#topics">话题分类</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <ul>
+          <li><span>内容更新：每周三</span></li>
+          <li><span>答疑时间：工作日</span></li>
+          <li><span>在线人数：约 620</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小草助手论坛 · 软件使用交流与工具教程互助社区</span>
+      <span>内容仅供交流参考，操作前请做好数据备份</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">弹窗标题</h3>
+    <p id="modalText">弹窗内容</p>
+    <form id="submitForm" style="display:none">
+      <label for="fName">称呼</label>
+      <input id="fName" type="text" placeholder="例如：一位新成员">
+      <label for="fTopic">投稿话题</label>
+      <input id="fTopic" type="text" placeholder="例如：快捷键练习心得">
+      <label for="fContent">内容概要</label>
+      <textarea id="fContent" rows="4" placeholder="简单说明场景、步骤与验证结果"></textarea>
+      <div style="margin-top:.9rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-primary" type="submit">提交投稿意向</button>
+        <button class="btn btn-ghost" type="button" id="formCancel">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.main-nav a').forEach(function(a){a.classList.remove('is-active');});
+      e.target.classList.add('is-active');
+    }
+  });
+
+  /* 搜索 + 分类筛选 */
+  var searchInput = document.getElementById('topicSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#topicGrid .card');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function filter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var qOk = (!q) || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', filter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      filter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.react.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var n = btn.querySelector('.n');
+      var base = parseInt(btn.dataset.count,10);
+      n.textContent = on ? base : base + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    });
+  });
+  document.querySelectorAll('.react.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var link = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('社区入口链接已复制');
+      }).catch(function(){
+        showToast('已准备好链接，请手动复制');
+      });
+    } else {
+      showToast('已准备好链接，请手动复制');
+    }
+  });
+
+  /* 弹窗：投稿入口 / 作者信息 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var submitForm = document.getElementById('submitForm');
+  var lastFocus = null;
+
+  function openModal(title, text, showForm){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    submitForm.style.display = showForm ? 'block' : 'none';
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus) lastFocus.focus();
+  }
+
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('投稿入口', '把你验证过的使用经验写下来，编辑会在三个工作日内回复确认。可以先简单填写下方信息。', true);
+  });
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = btn.dataset.author.split('：');
+      openModal('作者信息', parts[1] || btn.dataset.author, false);
+    });
+  });
+
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('formCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    closeModal();
+    showToast((name ? name + '，' : '') + '投稿意向已记录，感谢参与');
+    submitForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
